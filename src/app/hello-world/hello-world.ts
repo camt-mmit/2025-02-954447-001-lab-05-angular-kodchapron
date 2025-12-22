@@ -7,6 +7,4 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
   styleUrl: './hello-world.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class HelloWorld {
-
-}
+export class HelloWorld {}
